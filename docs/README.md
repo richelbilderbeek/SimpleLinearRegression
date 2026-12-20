@@ -8,5 +8,4 @@ SimpleLinearRegression is one of [Richèl Bilderbeek's tools](https://richelbild
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/SimpleLinearRegression)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
